@@ -6,23 +6,28 @@ import LeetcodeCard from "../components/LeetcodeCard";
 import Projects from "../components/Projects";
 import Footer from "../components/Footer";
 import RepositoryList from "../components/RepositoryList";
+import { useState } from "react";
+import SearchBar from "../components/SearchBar";
 
 function Dashboard() {
+  const [githubUser, setGithubUser] = useState("eka404");
+
   return (
     <>
       <Navbar />
 
       <div className="container">
-        <ProfileCard />
+        <SearchBar onSearch={setGithubUser} />
+        <ProfileCard username={githubUser} />
 
         <div className="cards">
-          <GithubCard />
+          <GithubCard username={githubUser} />
           <CodeforcesCard />
           <LeetcodeCard />
         </div>
 
         <Projects />
-        <RepositoryList />
+        <RepositoryList username={githubUser} />
         <Footer />
       </div>
     </>

@@ -1,19 +1,28 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 
-function ProfileCard() {
+function ProfileCard({ username }) {
 
-  const [user,setUser] = useState(null);
+  const [user, setUser] = useState(null);
+	const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+		setLoading(true);
+
     axios
-      .get("https://api.github.com/users/eka404")
+      .get(`https://api.github.com/users/${username}`)
       .then((res) => {
         setUser(res.data);
-      });
-  }, []);
+      	setLoading(false);
+      })
+			.catch(() => {
+				setLoading(false);
+			});
+  }, [username]);
 
-  if(!user) return <p>Loading...</p>;
+  if (loading) return <p>Loading...</p>;
+
+	if (!user) return <p>User not found</p>;
 
   return (
     <div className="profile-card">

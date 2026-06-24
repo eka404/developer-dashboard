@@ -2,16 +2,16 @@ import axios from "axios";
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
-function RepositoryList() {
+function RepositoryList({ username }) {
   const [repos, setRepos] = useState(null);
 
   useEffect(() => {
     axios
-      .get("https://api.github.com/users/eka404/repos")
+      .get(`https://api.github.com/users/${username}/repos`)
       .then((res) => {
         setRepos(res.data);
       });
-  }, []);
+  }, [username]);
 
   if (!repos) return <p>Loading...</p>;
 
