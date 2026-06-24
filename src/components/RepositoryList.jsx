@@ -54,14 +54,14 @@ function RepositoryList({ username }) {
       {filteredRepos.map((repo) => (
   			<div className="repo-card" key={repo.id}>
   				<Link to={`/repo/${username}/${repo.name}`}>
-    				<h3>{repo.name}</h3>
+    				<h2>{repo.name}</h2>
   				</Link>
 
   				<p>{repo.description}</p>
 				<p> ⭐ {repo.stargazers_count} </p>
 				<p> 🍴 {repo.forks_count} </p>
 				<p> {repo.language} </p>
-				<h2> Repositories ({filteredRepos.length}) </h2>
+				<h3> Repositories ({filteredRepos.length}) </h3>
 			</div>
 			))}
     </div>
