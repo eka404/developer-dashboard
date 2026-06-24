@@ -29,8 +29,44 @@ function ProfileCard() {
       <p>Public Repositories: {user.public_repos}</p>
       <p>C++ • React • Node.js • MongoDB</p>
 
-    </div>
-  );
+      <div className="social-links">
+
+  			<a
+					href="https://github.com/eka404"
+					target="_blank"
+					rel="noreferrer"
+				>
+					GitHub
+				</a>
+
+				<a
+					href="https://www.linkedin.com/in/ekakshar-shreyas-49a007320/"
+					target="_blank"
+					rel="noreferrer"
+				>
+					LinkedIn
+				</a>
+
+				<a
+					href="https://leetcode.com/u/eka404/"
+					target="_blank"
+					rel="noreferrer"
+				>
+					LeetCode
+				</a>
+
+				<a
+					href="https://codeforces.com/profile/eka404"
+					target="_blank"
+					rel="noreferrer"
+				>
+					Codeforces
+				</a>
+
+			</div>
+
+		</div>
+	);
 }
 
 export default ProfileCard;

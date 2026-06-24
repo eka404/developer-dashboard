@@ -5,6 +5,7 @@ import CodeforcesCard from "../components/CodeforcesCard";
 import LeetcodeCard from "../components/LeetcodeCard";
 import Projects from "../components/Projects";
 import Footer from "../components/Footer";
+import RepositoryList from "../components/RepositoryList";
 
 function Dashboard() {
   return (
@@ -21,7 +22,7 @@ function Dashboard() {
         </div>
 
         <Projects />
-
+        <RepositoryList />
         <Footer />
       </div>
     </>

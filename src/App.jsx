@@ -1,8 +1,17 @@
-import "./App.css";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
 import Dashboard from "./pages/Dashboard";
+import RepositoryDetails from "./pages/RepositoryDetails";
 
 function App() {
-  return <Dashboard />;
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Dashboard />} />
+        <Route path="/repo/:repoName" element={<RepositoryDetails />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
 export default App;
