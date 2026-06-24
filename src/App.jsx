@@ -8,7 +8,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Dashboard />} />
-        <Route path="/repo/:repoName" element={<RepositoryDetails />} />
+        <Route path="/repo/:username/:repoName" element={<RepositoryDetails />} />
       </Routes>
     </BrowserRouter>
   );

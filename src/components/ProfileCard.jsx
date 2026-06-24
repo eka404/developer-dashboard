@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
+import { ClipLoader } from "react-spinners";
 
 function ProfileCard({ username }) {
 
@@ -20,7 +21,7 @@ function ProfileCard({ username }) {
 			});
   }, [username]);
 
-  if (loading) return <p>Loading...</p>;
+  if (loading) return <ClipLoader />;
 
 	if (!user) return <p>User not found</p>;
 
@@ -41,7 +42,7 @@ function ProfileCard({ username }) {
       <div className="social-links">
 
   			<a
-					href="https://github.com/eka404"
+					href={user.html_url}
 					target="_blank"
 					rel="noreferrer"
 				>

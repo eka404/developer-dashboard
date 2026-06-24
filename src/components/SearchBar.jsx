@@ -20,7 +20,7 @@ function SearchBar({ onSearch }) {
             onSearch(username);
           }
         }}
-      />
+      />  
 
       <button onClick={handleSubmit}>
         Search

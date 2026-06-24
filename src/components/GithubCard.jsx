@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
+import { ClipLoader } from "react-spinners";
 
 function GithubCard({ username }) {
   const [user, setUser] = useState(null);
@@ -20,7 +21,7 @@ function GithubCard({ username }) {
 
   }, [username]);
 
-  if (loading) return <p>Loading...</p>;
+  if (loading) return <ClipLoader />;
 
   if (!user) return <p>User Not Found</p>;
 

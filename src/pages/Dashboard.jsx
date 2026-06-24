@@ -6,8 +6,10 @@ import LeetcodeCard from "../components/LeetcodeCard";
 import Projects from "../components/Projects";
 import Footer from "../components/Footer";
 import RepositoryList from "../components/RepositoryList";
-import { useState } from "react";
+import Contact from "../components/Contact";
+import ContributionCard from "../components/ContributionCard";
 import SearchBar from "../components/SearchBar";
+import { useState } from "react";
 
 function Dashboard() {
   const [githubUser, setGithubUser] = useState("eka404");
@@ -25,7 +27,8 @@ function Dashboard() {
           <CodeforcesCard />
           <LeetcodeCard />
         </div>
-
+        <Contact />
+        <ContributionCard username={githubUser} />
         <Projects />
         <RepositoryList username={githubUser} />
         <Footer />

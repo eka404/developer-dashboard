@@ -139,3 +139,20 @@ footer{
   border-radius:8px;
   cursor:pointer;
 }
+
+.repo-search{
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  margin-bottom:20px;
+  font-size:16px;
+}
+
+.back-btn{
+  padding:10px 20px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  margin-bottom:20px;
+}
