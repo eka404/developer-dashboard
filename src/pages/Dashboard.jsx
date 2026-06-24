@@ -25,11 +25,16 @@ function Dashboard() {
         <div className="cards">
           <GithubCard username={githubUser} />
           <CodeforcesCard />
-          <LeetcodeCard />
+          <LeetcodeCard username="eka404" />
         </div>
-        <Contact />
+        <br />
+        <div>
+          <Contact />
+        </div>
+        <br />
         <ContributionCard username={githubUser} />
         <Projects />
+        <br />
         <RepositoryList username={githubUser} />
         <Footer />
       </div>

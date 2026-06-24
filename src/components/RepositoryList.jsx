@@ -58,24 +58,11 @@ function RepositoryList({ username }) {
   				</Link>
 
   				<p>{repo.description}</p>
-
-					<p>
-					⭐ {repo.stargazers_count}
-					</p>
-
-					<p>
-					🍴 {repo.forks_count}
-					</p>
-
-					<p>
-					{repo.language}
-					</p>
-
-					<h2>
-						Repositories ({filteredRepos.length})
-					</h2>
-
-				</div>
+				<p> ⭐ {repo.stargazers_count} </p>
+				<p> 🍴 {repo.forks_count} </p>
+				<p> {repo.language} </p>
+				<h2> Repositories ({filteredRepos.length}) </h2>
+			</div>
 			))}
     </div>
   );

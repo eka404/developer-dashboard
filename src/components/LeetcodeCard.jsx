@@ -1,13 +1,18 @@
-function LeetcodeCard() {
+function LeetcodeCard({ username }) {
   return (
     <div className="card">
       <h2>LeetCode</h2>
 
-      <p>Current Rating: 1624</p>
+      <p>Username: {username}</p>
+      <p>Profile Status: Active</p>
 
-      <p>Highest Rating: 1646</p>
-
-      <p>Problems Solved: 500+</p>
+      <a
+        href="https://leetcode.com/u/eka404/"
+        target="_blank"
+        rel="noreferrer"
+      >
+        View Profile
+      </a>
     </div>
   );
 }
